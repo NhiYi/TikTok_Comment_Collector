@@ -1,0 +1,29 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Security
+.env
+.env.*
+*.token
+cookies.json
+storage_state.json
+
+# Raw data
+du_lieu_csv/*.csv
+output/
+logs/
+*.xlsx
+*.parquet
+
+# Video URLs
+video_urls.txt
+
+# IDE
+.vscode/
+
+# Browser data
+browser_profile/
