@@ -216,9 +216,7 @@ Dữ liệu bình luận gốc không được công khai trên Repository này.
 ## 14. Tác giả
 
 - Tác giả: Nguyễn Thị Tuyết Nhi
-- Chuyên ngành: Hệ thống thông tin
 - GitHub: [NhiYi](https://github.com/NhiYi)
-- Năm thực hiện: 2026
 
 ---
 
